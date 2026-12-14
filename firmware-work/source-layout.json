@@ -1,0 +1,72 @@
+{
+  "package-file": {
+    "header_offset": 553650,
+    "offset": 555558,
+    "length": 225,
+    "flash_sector": 4294967295,
+    "partition_sectors": 0
+  },
+  "parameter": {
+    "header_offset": 553762,
+    "offset": 557606,
+    "length": 504,
+    "flash_sector": 0,
+    "partition_sectors": 16384
+  },
+  "bootloader": {
+    "header_offset": 553874,
+    "offset": 559654,
+    "length": 553408,
+    "flash_sector": 4294967295,
+    "partition_sectors": 0
+  },
+  "uboot": {
+    "header_offset": 553986,
+    "offset": 1114662,
+    "length": 4194304,
+    "flash_sector": 16384,
+    "partition_sectors": 8192
+  },
+  "misc": {
+    "header_offset": 554098,
+    "offset": 5308966,
+    "length": 49152,
+    "flash_sector": 24576,
+    "partition_sectors": 8192
+  },
+  "boot": {
+    "header_offset": 554210,
+    "offset": 5358118,
+    "length": 41623040,
+    "flash_sector": 32768,
+    "partition_sectors": 131072
+  },
+  "recovery": {
+    "header_offset": 554322,
+    "offset": 46981670,
+    "length": 47257600,
+    "flash_sector": 163840,
+    "partition_sectors": 262144
+  },
+  "rootfs": {
+    "header_offset": 554434,
+    "offset": 94239270,
+    "length": 5623017472,
+    "flash_sector": 491520,
+    "partition_sectors": 25165824
+  },
+  "oem": {
+    "header_offset": 554546,
+    "offset": 5717256742,
+    "length": 12582912,
+    "flash_sector": 25657344,
+    "partition_sectors": 262144
+  },
+  "userdata": {
+    "header_offset": 554658,
+    "offset": 5729839654,
+    "length": 8388608,
+    "flash_sector": 25919488,
+    "partition_sectors": 4294967295
+  }
+}

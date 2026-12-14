@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+device_id=$(findmnt -rn -o MAJ:MIN / | tr -d '[:space:]')
+device_name=$(sed -n 's/^DEVNAME=//p' "/sys/dev/block/$device_id/uevent")
+rootdev="/dev/$device_name"
+test -b "$rootdev"
+resize2fs "$rootdev"
+for label in oem userdata; do
+    target=$(findfs "PARTLABEL=$label" 2>/dev/null || true)
+    if test -n "$target"; then resize2fs "$target"; fi
+done
+touch /var/lib/tspi-filesystems-grown

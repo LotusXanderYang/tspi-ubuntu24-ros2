@@ -1,0 +1,81 @@
+{
+  "source": "tspi-1m-kernel6.1-ubuntu22-hdmi-20260522.img",
+  "output": "tspi-ubuntu24-jazzy-80g-v2.img",
+  "source_checks": {
+    "sha256": "ad0e815e4c975ac469975e38d09e4db3c23d4d17d04be5da8162cf2a9e7fca04",
+    "md5_trailer": "58c6a6e9df9cca7e5d7f9870c8006812",
+    "rkaf_crc32": "d7b54c00",
+    "bytes": 5738228298
+  },
+  "output_checks": {
+    "sha256": "4224f563418b61dfd35a27852f946b41bb7a468df2d3cd8a2d8616215a01ad79",
+    "md5_trailer": "41b472a636c624b1647d52e62cd147b1",
+    "rkaf_crc32": "574062ff",
+    "bytes": 2843511370
+  },
+  "partitions": [
+    {
+      "name": "uboot",
+      "start": 16384,
+      "sectors": 8192
+    },
+    {
+      "name": "misc",
+      "start": 24576,
+      "sectors": 8192
+    },
+    {
+      "name": "boot",
+      "start": 32768,
+      "sectors": 131072
+    },
+    {
+      "name": "recovery",
+      "start": 163840,
+      "sectors": 262144
+    },
+    {
+      "name": "backup",
+      "start": 425984,
+      "sectors": 65536
+    },
+    {
+      "name": "rootfs",
+      "start": 491520,
+      "sectors": 167772160
+    },
+    {
+      "name": "oem",
+      "start": 168263680,
+      "sectors": 262144
+    },
+    {
+      "name": "userdata",
+      "start": 168525824,
+      "sectors": null
+    }
+  ],
+  "preserved_payloads_sha256": {
+    "package-file": "d54d132ce40b0a620e9329db3204dc97fcfce15b9a160a86fd0399e00bd42484",
+    "bootloader": "e9b24f264d129fefa007f694d80345ed550c3682e6fcbc5a74ca0f961ff48854",
+    "uboot": "00a7fd6638513ed5610fe4fc053d6ec17429678b15f8a302a087aea65ac55aeb",
+    "misc": "2aae7dc846aaf25f1cadf55f1666862046c6db9d65d84bdc07fa039dac405606",
+    "boot": "a14327d1b95510a79a187467cd664973bb74ed63e3ab586631a1a55a8f2f89a5",
+    "recovery": "d9a27771d842b40f7fad6cf5e873c0617f0b86e301fedb0b4a65767325d9684f",
+    "oem": "2f5f9f9e8b6bb3e8f25c6e62c82bf8a216a6c56e7e049128e0f5b74f452343fc",
+    "userdata": "4171248d7ebf78733878b4fa01fd3cd5f635ef41c6e1703ee619167f63e76c6d"
+  },
+  "rootfs_sha256": "b3e89213eb5849e96ea947a5142b377199a64a7497ccaf4e8a5e36a37e244ebb",
+  "status": "Offline verified experimental image; hardware boot and peripherals NOT tested",
+  "rootfs_growth": "First-boot service grows ext4 to 80 GiB partition",
+  "display": "XFCE with software modesetting, vendor GPU/ISP/NPU userspace not migrated",
+  "fix": "Strip whitespace from findmnt MAJ:MIN before constructing sysfs path",
+  "regression": {
+    "old_bug_reproduced": true,
+    "fixed_script_passed": true,
+    "on_board_sed_patch_passed": true,
+    "mock_resize_targets": 3,
+    "scope": "Mock files and stub resize2fs, no actual disk modified"
+  },
+  "filesystem_check": "e2fsck -fn passed on patched v2 rootfs"
+}
